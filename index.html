@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabajo Integrador Final</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1><u>Tarjeta de Presentación Interactiva</u></h1>
+
+    <div class="contenedor-principal">
+        
+        <div class="formulario">
+            <label>Nombre:</label>
+            <input type="text" id="input-nombre" placeholder="Ingresa tu nombre">
+
+            <label>Apellido:</label>
+            <input type="text" id="input-apellido" placeholder="Ingresa tu apellido">
+
+            <label>Edad:</label>
+            <input type="number" id="input-edad" placeholder="Ingresa tu edad">
+
+            <label>Ciudad:</label>
+            <input type="text" id="input-ciudad" placeholder="Ingresa tu ciudad">
+
+            <p><button id="btn-mostrar" class="btn-primario">Mostrar datos</button></p>
+            
+            <button id="btn-limpiar" class="btn-secundario">Limpiar datos</button>
+        </div>
+
+        <div id="tarjeta-presentacion" class="tarjeta">
+            <h2>Datos Ingresados:</h2>
+            <p><strong>Nombre:</strong> <span id="resultado-nombre">---</span></p>
+            <p><strong>Apellido:</strong> <span id="resultado-apellido">---</span></p>
+            <p><strong>Edad:</strong> <span id="resultado-edad">---</span></p>
+            <p><strong>Ciudad:</strong> <span id="resultado-ciudad">---</span></p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
